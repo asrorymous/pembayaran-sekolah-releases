@@ -23,8 +23,8 @@ Aplikasi desktop offline untuk pembayaran sekolah & madrasah — siswa, tagihan,
 
 ## 🖥️ Persyaratan
 
-- **Windows 10/11** (64-bit) 
-- **Linux** (AppImage) 
+- **Windows 10/11** (64-bit)
+- **Linux** (AppImage)
 
 ---
 
@@ -37,6 +37,7 @@ Aplikasi desktop offline untuk pembayaran sekolah & madrasah — siswa, tagihan,
 5. Jalankan aplikasi dari desktop atau menu Start.
 
 **Login default:**
+
 - Username: `admin`
 - Password: `admin123`
 
@@ -47,16 +48,10 @@ Aplikasi desktop offline untuk pembayaran sekolah & madrasah — siswa, tagihan,
 ## 🐧 Instalasi (Linux)
 
 1. Unduh file `Pembayaran-<versi>.AppImage`.
-2. Beri izin eksekusi:
-   ```bash
-   chmod +x Pembayaran-<versi>.AppImage
+2. Beri izin eksekusi: `chmod +x Pembayaran-<versi>.AppImage`
+3. Jalankan: `./Pembayaran-<versi>.AppImage`
 
-    Jalankan:
-    bash
-
-    ./Pembayaran-<versi>.AppImage
-
-🔧 Pengaturan Awal
+## 🔧 Pengaturan Awal
 
 Setelah login, lakukan langkah berikut sebelum mulai mencatat transaksi:
 
@@ -76,7 +71,7 @@ Setelah login, lakukan langkah berikut sebelum mulai mencatat transaksi:
 
     Generate Tagihan — otomatis saat tambah siswa, atau tombol Generate Massal
 
-🔐 Lisensi Premium
+## 🔐 Lisensi Premium
 
 Beberapa fitur memerlukan lisensi:
 
